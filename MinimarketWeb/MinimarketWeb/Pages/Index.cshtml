@@ -1,10 +1,18 @@
 ﻿@page
 @model IndexModel
 @{
-    ViewData["Title"] = "Home page";
+    ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="hero tarjeta">
+    <h1>Inventario Minimarket</h1>
+    <p>Controla tus productos, precios y existencias en un solo lugar: registra, consulta, edita y elimina artículos de forma rápida y segura.</p>
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <a id="btnIrProductos" class="btn btn-primary btn-lg" asp-page="/Productos/Index">Ir a productos</a>
+    }
+    else
+    {
+        <a id="btnIrLogin" class="btn btn-primary btn-lg" asp-page="/Login">Iniciar sesión</a>
+    }
 </div>

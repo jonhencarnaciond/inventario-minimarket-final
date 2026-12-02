@@ -1,4 +1,4 @@
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.Data.Sqlite;
 using MinimarketWeb.Data;
@@ -32,7 +32,7 @@ namespace MinimarketWeb.Pages.Productos
             }
             catch (SqliteException ex) when (ex.SqliteErrorCode == 19)
             {
-                Errores.Add("Ya existe un producto con ese c�digo.");
+                Errores.Add("Ya existe un producto con ese código.");
                 return Page();
             }
 

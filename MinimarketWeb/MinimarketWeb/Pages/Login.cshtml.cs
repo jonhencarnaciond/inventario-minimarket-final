@@ -1,4 +1,4 @@
-using System.Security.Claims;
+ï»¿using System.Security.Claims;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
@@ -15,7 +15,7 @@ namespace MinimarketWeb.Pages
         {
             if (string.IsNullOrWhiteSpace(Usuario) || string.IsNullOrWhiteSpace(Clave))
             {
-                Mensaje = "Debe ingresar usuario y contraseña";
+                Mensaje = "Debe ingresar usuario y contraseÃ±a";
                 return Page();
             }
 
@@ -27,7 +27,7 @@ namespace MinimarketWeb.Pages
                 return RedirectToPage("/Productos/Index");
             }
 
-            Mensaje = "Usuario o contraseña incorrectos";
+            Mensaje = "Usuario o contraseÃ±a incorrectos";
             return Page();
         }
     }

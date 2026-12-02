@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html><html lang='es'><head><meta charset='utf-8'>
+<title>Reporte de pruebas - Inventario Minimarket</title><style>
+body{font-family:'Segoe UI',Arial,sans-serif;margin:0;background:#f3f4f6;color:#1f2937}
+header{background:#1f3a5f;color:#fff;padding:24px 40px}
+main{padding:24px 40px}
+.resumen{display:flex;gap:16px;margin-bottom:24px}
+.tarjeta{background:#fff;border-radius:8px;padding:16px 28px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.tarjeta b{display:block;font-size:28px}
+h2{color:#1f3a5f;margin-top:32px}
+.caso{background:#fff;border-radius:8px;padding:16px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.15);display:flex;gap:16px}
+.caso img{width:280px;border:1px solid #d1d5db;border-radius:4px}
+.ok{color:#059669;font-weight:bold}.fallo{color:#dc2626;font-weight:bold}
+pre{white-space:pre-wrap;margin:0}
+</style></head><body>
+<header><h1>Reporte de pruebas automatizadas</h1>
+<p>Aplicación: Inventario Minimarket · Herramienta: Selenium WebDriver (C#) · Fecha: 02/12/2026 16:42</p></header>
+<main>
+<div class='resumen'>
+<div class='tarjeta'><b>16</b>Escenarios</div>
+<div class='tarjeta'><b class='ok'>16</b>Aprobados</div>
+<div class='tarjeta'><b class='fallo'>0</b>Fallidos</div>
+</div>
+<h2>HU-01 - Iniciar sesi&#243;n</h2>
+<div class='caso'><div style='flex:1'>
+<h3>Camino feliz - Login v&#225;lido — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:41:44 · 2.8 s</small></p></div>
+<a href='capturas/HU01Iniciarsesión_CaminofelizLoginválido_OK.png' target='_blank'><img src='capturas/HU01Iniciarsesión_CaminofelizLoginválido_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>Negativa - Credenciales incorrectas — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:41:47 · 2.2 s</small></p></div>
+<a href='capturas/HU01Iniciarsesión_NegativaCredencialesincorrectas_OK.png' target='_blank'><img src='capturas/HU01Iniciarsesión_NegativaCredencialesincorrectas_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>L&#237;mites - Campos vac&#237;os y clave muy larga — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:41:49 · 2.7 s</small></p></div>
+<a href='capturas/HU01Iniciarsesión_LímitesCamposvacíosyclavemuylarga_OK.png' target='_blank'><img src='capturas/HU01Iniciarsesión_LímitesCamposvacíosyclavemuylarga_OK.png' alt='Captura'></a>
+</div>
+<h2>HU-02 - Registrar producto</h2>
+<div class='caso'><div style='flex:1'>
+<h3>Camino feliz - Crear producto — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:41:52 · 3.3 s</small></p></div>
+<a href='capturas/HU02Registrarproducto_CaminofelizCrearproducto_OK.png' target='_blank'><img src='capturas/HU02Registrarproducto_CaminofelizCrearproducto_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>Negativa - C&#243;digo duplicado — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:41:55 · 5.2 s</small></p></div>
+<a href='capturas/HU02Registrarproducto_NegativaCódigoduplicado_OK.png' target='_blank'><img src='capturas/HU02Registrarproducto_NegativaCódigoduplicado_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>L&#237;mites - Valores m&#225;ximos permitidos — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:00 · 3.3 s</small></p></div>
+<a href='capturas/HU02Registrarproducto_LímitesValoresmáximospermitidos_OK.png' target='_blank'><img src='capturas/HU02Registrarproducto_LímitesValoresmáximospermitidos_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>L&#237;mites - Valores fuera de rango — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:03 · 7.8 s</small></p></div>
+<a href='capturas/HU02Registrarproducto_LímitesValoresfueraderango_OK.png' target='_blank'><img src='capturas/HU02Registrarproducto_LímitesValoresfueraderango_OK.png' alt='Captura'></a>
+</div>
+<h2>HU-03 - Consultar listado de productos</h2>
+<div class='caso'><div style='flex:1'>
+<h3>Camino feliz - Producto visible en el listado — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:11 · 3.2 s</small></p></div>
+<a href='capturas/HU03Consultarlistadodeproductos_CaminofelizProductovisibleenellistado_OK.png' target='_blank'><img src='capturas/HU03Consultarlistadodeproductos_CaminofelizProductovisibleenellistado_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>Negativa - Listado sin iniciar sesi&#243;n — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:14 · 1.4 s</small></p></div>
+<a href='capturas/HU03Consultarlistadodeproductos_NegativaListadosininiciarsesión_OK.png' target='_blank'><img src='capturas/HU03Consultarlistadodeproductos_NegativaListadosininiciarsesión_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>L&#237;mites - Producto con valores m&#237;nimos — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:16 · 3.3 s</small></p></div>
+<a href='capturas/HU03Consultarlistadodeproductos_LímitesProductoconvaloresmínimos_OK.png' target='_blank'><img src='capturas/HU03Consultarlistadodeproductos_LímitesProductoconvaloresmínimos_OK.png' alt='Captura'></a>
+</div>
+<h2>HU-04 - Actualizar producto</h2>
+<div class='caso'><div style='flex:1'>
+<h3>Camino feliz - Editar producto — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:19 · 3.9 s</small></p></div>
+<a href='capturas/HU04Actualizarproducto_CaminofelizEditarproducto_OK.png' target='_blank'><img src='capturas/HU04Actualizarproducto_CaminofelizEditarproducto_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>Negativa - Nombre vac&#237;o — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:23 · 3.6 s</small></p></div>
+<a href='capturas/HU04Actualizarproducto_NegativaNombrevacío_OK.png' target='_blank'><img src='capturas/HU04Actualizarproducto_NegativaNombrevacío_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>L&#237;mites - Nombre de 51 caracteres — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:27 · 4.0 s</small></p></div>
+<a href='capturas/HU04Actualizarproducto_LímitesNombrede51caracteres_OK.png' target='_blank'><img src='capturas/HU04Actualizarproducto_LímitesNombrede51caracteres_OK.png' alt='Captura'></a>
+</div>
+<h2>HU-05 - Eliminar producto</h2>
+<div class='caso'><div style='flex:1'>
+<h3>Camino feliz - Confirmar eliminaci&#243;n — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:31 · 3.8 s</small></p></div>
+<a href='capturas/HU05Eliminarproducto_CaminofelizConfirmareliminación_OK.png' target='_blank'><img src='capturas/HU05Eliminarproducto_CaminofelizConfirmareliminación_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>Negativa - Cancelar eliminaci&#243;n — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:34 · 3.4 s</small></p></div>
+<a href='capturas/HU05Eliminarproducto_NegativaCancelareliminación_OK.png' target='_blank'><img src='capturas/HU05Eliminarproducto_NegativaCancelareliminación_OK.png' alt='Captura'></a>
+</div>
+<div class='caso'><div style='flex:1'>
+<h3>L&#237;mites - Eliminar producto con valores m&#225;ximos — <span class='ok'>APROBADO</span></h3>
+<pre>Prueba exitosa.</pre>
+<p><small>16:42:38 · 3.7 s</small></p></div>
+<a href='capturas/HU05Eliminarproducto_LímitesEliminarproductoconvaloresmáximos_OK.png' target='_blank'><img src='capturas/HU05Eliminarproducto_LímitesEliminarproductoconvaloresmáximos_OK.png' alt='Captura'></a>
+</div>
+</main></body></html>

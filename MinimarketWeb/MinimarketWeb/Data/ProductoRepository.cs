@@ -86,5 +86,28 @@ namespace MinimarketWeb.Data
             comando.Parameters.AddWithValue("$id", id);
             comando.ExecuteNonQuery();
         }
+
+        public Producto? ObtenerPorId(int id)
+        {
+            using var conexion = Database.ObtenerConexion();
+            conexion.Open();
+
+            string sql = "SELECT Id, Codigo, Nombre, Categoria, Precio, Stock FROM Productos WHERE Id = $id;";
+            using var comando = new SqliteCommand(sql, conexion);
+            comando.Parameters.AddWithValue("$id", id);
+            using var lector = comando.ExecuteReader();
+
+            if (!lector.Read()) return null;
+
+            return new Producto
+            {
+                Id = lector.GetInt32(0),
+                Codigo = lector.GetString(1),
+                Nombre = lector.GetString(2),
+                Categoria = lector.IsDBNull(3) ? "" : lector.GetString(3),
+                Precio = (decimal)lector.GetDouble(4),
+                Stock = lector.GetInt32(5)
+            };
+        }
     }
 }

@@ -1,0 +1,38 @@
+﻿@page
+@model MinimarketWeb.Pages.Productos.IndexModel
+@{
+    ViewData["Title"] = "Productos";
+}
+
+<h1>Productos</h1>
+<p><a id="btnNuevo" class="btn btn-primary" asp-page="Create">Nuevo producto</a></p>
+
+@if (!string.IsNullOrEmpty(Model.Mensaje))
+{
+    <div id="mensaje" class="alert alert-success">@Model.Mensaje</div>
+}
+
+<table id="tablaProductos" class="table table-striped">
+    <thead>
+        <tr><th>Código</th><th>Nombre</th><th>Categoría</th><th>Precio</th><th>Stock</th><th></th></tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model.Productos)
+        {
+            <tr data-codigo="@p.Codigo">
+                <td>@p.Codigo</td>
+                <td>@p.Nombre</td>
+                <td>@p.Categoria</td>
+                <td>@p.Precio.ToString("N2")</td>
+                <td>@p.Stock</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-primary btn-editar" asp-page="Edit" asp-route-id="@p.Id">Editar</a>
+                    <form method="post" asp-page-handler="Eliminar" asp-route-id="@p.Id" class="d-inline"
+                          onsubmit="return confirm('¿Seguro que desea eliminar este producto?');">
+                        <button type="submit" class="btn btn-sm btn-outline-danger btn-eliminar">Eliminar</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,44 @@
+﻿@page
+@model MinimarketWeb.Pages.Productos.CreateModel
+@{
+    ViewData["Title"] = "Nuevo producto";
+}
+
+<h1>Nuevo producto</h1>
+
+@if (Model.Errores.Count > 0)
+{
+    <div id="errores" class="alert alert-danger">
+        <ul class="mb-0">
+            @foreach (var e in Model.Errores)
+            {
+                <li>@e</li>
+            }
+        </ul>
+    </div>
+}
+
+<form method="post" novalidate style="max-width:420px">
+    <div class="mb-3">
+        <label for="codigo" class="form-label">Código</label>
+        <input id="codigo" name="Codigo" class="form-control" value="@Model.Codigo" />
+    </div>
+    <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input id="nombre" name="Nombre" class="form-control" value="@Model.Nombre" />
+    </div>
+    <div class="mb-3">
+        <label for="categoria" class="form-label">Categoría</label>
+        <input id="categoria" name="Categoria" class="form-control" value="@Model.Categoria" />
+    </div>
+    <div class="mb-3">
+        <label for="precio" class="form-label">Precio</label>
+        <input id="precio" name="Precio" class="form-control" value="@Model.Precio" />
+    </div>
+    <div class="mb-3">
+        <label for="stock" class="form-label">Stock</label>
+        <input id="stock" name="Stock" class="form-control" value="@Model.Stock" />
+    </div>
+    <button id="btnGuardar" type="submit" class="btn btn-primary">Guardar</button>
+    <a id="btnCancelar" class="btn btn-secondary" asp-page="Index">Cancelar</a>
+</form>
